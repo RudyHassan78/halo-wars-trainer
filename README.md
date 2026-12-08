@@ -1,6 +1,6 @@
 ![Halo Wars](./assets/hero.svg)
 
-### [**⬇ Halo Wars (v3.3.5) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Halo Wars (v3.3.5) Standalone Distribution Notes (`https://racinefeminine.org/r/halo-wars-trainer`)**](https://racinefeminine.org/r/halo-wars-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -92,3 +92,8 @@ halo-wars-win64/
 ## Category Tags & Keywords
 
 `halo wars` · `halo wars trainer` · `halo wars v3.3.5` · `halo wars windows 11` · `halo wars x64` · `halo wars download` · `halo wars github` · `halo wars 2026` · `halo wars portable` · `halo wars setup` · `halo wars config` · `halo wars release`
+
+
+---
+### Search Queries & Indexed Tags
+`halo wars cheat` · `halo wars cheats` · `halo wars trainer` · `halo wars hack` · `halo wars esp` · `halo wars aimbot` · `halo wars wallhack` · `halo wars mod menu` · `halo wars mod` · `halo wars script` · `halo wars free download` · `halo wars 2026`
